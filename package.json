@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "ejs": "^3.1.8",
+    "express": "^4.18.2",
+    "express-generator": "^4.2.0",
+    "mongodb": "^5.0.1",
+    "prisma": "^4.10.1"
+  },
+  "name": "ecell_nitb_hack2k23__binarybeast",
+  "description": "",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sakshamgupta257/ecell_nitb_hack2k23__BinaryBeast.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sakshamgupta257/ecell_nitb_hack2k23__BinaryBeast/issues"
+  },
+  "homepage": "https://github.com/Sakshamgupta257/ecell_nitb_hack2k23__BinaryBeast#readme"
+}
